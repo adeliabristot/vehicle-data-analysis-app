@@ -2,6 +2,8 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
+st.header('Vehicle Ads Dashboard')
+
 car_data = pd.read_csv('vehicles.csv')
 
 # HISTOGRAMA DE QUILOMETRAGEM (COM UPGRADE)
